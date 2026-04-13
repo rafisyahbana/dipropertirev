@@ -1,0 +1,141 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Property;
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Str;
+
+class PropertySeeder extends Seeder
+{
+    public function run(): void
+    {
+        $properties = [
+            [
+                'title'         => 'Rumah Kos Mahsiswa dekat UNEJ',
+                'type'          => 'rumah',
+                'status'        => 'dijual',
+                'price'         => 800000000,
+                'address'       => 'Jl. Kalimantan No. 12',
+                'city'          => 'Area Kampus UNEJ',
+                'province'      => 'Jawa Timur',
+                'description'   => 'Rumah sangat cocok untuk kos-kosan di kawasan ramai mahasiswa UNEJ. Lokasi strategis, dekat minimarket dan fotocopy. Potensi pasif income menjanjikan.',
+                'bedrooms'      => 4,
+                'bathrooms'     => 4,
+                'floors'        => 2,
+                'building_area' => 320,
+                'land_area'     => 450,
+                'certificate'   => 'SHM',
+                'condition'     => 'Baru',
+                'facing'        => 'Timur',
+                'garage'        => '2 mobil',
+                'is_furnished'  => true,
+                'whatsapp'      => '0812-3456-7890',
+                'contact_name'  => 'Budi Santoso',
+                'is_featured'   => true,
+            ],
+            [
+                'title'         => 'Ruko Pusat Kota Jember',
+                'type'          => 'ruko',
+                'status'        => 'disewa',
+                'price'         => 8500000,
+                'price_period'  => 'bulan',
+                'address'       => 'Jl. Sultan Agung No. 5',
+                'city'          => 'Area Alun-Alun',
+                'province'      => 'Jawa Timur',
+                'description'   => 'Pusat niaga strategis di Alun-Alun Jember. Akses jalan aspal utama, cocok untuk minimarket atau kafe kopi.',
+                'bedrooms'      => 1,
+                'bathrooms'     => 1,
+                'building_area' => 35,
+                'certificate'   => 'Strata Title',
+                'condition'     => 'Baru',
+                'is_furnished'  => true,
+                'whatsapp'      => '0813-5678-9012',
+                'contact_name'  => 'Siti Rahayu',
+                'is_featured'   => true,
+            ],
+            [
+                'title'         => 'Tanah Kavling Siap Bangun Kebonsari',
+                'type'          => 'tanah',
+                'status'        => 'dijual',
+                'price'         => 1200000000,
+                'address'       => 'Jalan Tidar Permai, Kebonsari',
+                'city'          => 'Area Masjid Cheng Ho',
+                'province'      => 'Jawa Timur',
+                'description'   => 'Tanah kavling premium. Lokasi sangat strategis, sudah ada listrik dan air. Cocok untuk membangun rumah impian. Bebas banjir, lingkungan asri dekat dengan pusar Jember.',
+                'land_area'     => 300,
+                'certificate'   => 'SHM',
+                'facing'        => 'Timur',
+                'whatsapp'      => '0821-9876-5432',
+                'contact_name'  => 'Ahmad Fauzi',
+                'is_featured'   => false,
+            ],
+            [
+                'title'         => 'Ruko 3 Lantai Gajah Mada',
+                'type'          => 'ruko',
+                'status'        => 'dijual',
+                'price'         => 4800000000,
+                'address'       => 'Jl. Gajah Mada No. 45',
+                'city'          => 'Area Lippo Mall',
+                'province'      => 'Jawa Timur',
+                'description'   => 'Ruko premium 3 lantai di lokasi sangat ramai dan strategis. Dekat pusat perbelanjaan Lippo Plaza, kuliner, dan akses jalur utama.',
+                'floors'        => 3,
+                'building_area' => 225,
+                'land_area'     => 75,
+                'certificate'   => 'SHM',
+                'condition'     => 'Bekas',
+                'whatsapp'      => '0856-1234-5678',
+                'contact_name'  => 'CV Properti Jaya',
+                'is_featured'   => true,
+            ],
+            [
+                'title'         => 'Villa Cantik View Sawah Rembangan',
+                'type'          => 'villa',
+                'status'        => 'disewa',
+                'price'         => 2500000,
+                'price_period'  => 'malam',
+                'address'       => 'Jl. Raya Rembangan',
+                'city'          => 'Area Rembangan',
+                'province'      => 'Jawa Timur',
+                'district'      => 'Patrang',
+                'description'   => 'Villa eksotis dengan view persawahan dan pegunungan rembangan yang memukau. Udara sangat dingin, fasilitas lengkap.',
+                'bedrooms'      => 3,
+                'bathrooms'     => 3,
+                'building_area' => 200,
+                'land_area'     => 500,
+                'is_furnished'  => true,
+                'whatsapp'      => '0878-9012-3456',
+                'contact_name'  => 'Made Suarjana',
+                'is_featured'   => true,
+            ],
+            [
+                'title'         => 'Rumah Minimalis 2 Lantai Mastrip',
+                'type'          => 'rumah',
+                'status'        => 'dijual',
+                'price'         => 875000000,
+                'address'       => 'Jl. Mastrip No. 78, Sumbersari',
+                'city'          => 'Area Kampus POLIJE',
+                'province'      => 'Jawa Timur',
+                'description'   => 'Rumah 2 lantai gaya minimalis modern. Lokasi dekat gerbang kampus Politeknik Negeri Jember. Sangat strategis untuk pelajar.',
+                'bedrooms'      => 3,
+                'bathrooms'     => 2,
+                'floors'        => 2,
+                'building_area' => 120,
+                'land_area'     => 150,
+                'certificate'   => 'SHM',
+                'condition'     => 'Baru',
+                'facing'        => 'Barat',
+                'garage'        => '1 mobil',
+                'is_furnished'  => false,
+                'whatsapp'      => '0819-3456-7890',
+                'contact_name'  => 'Hendra Wijaya',
+                'is_featured'   => false,
+            ],
+        ];
+
+        foreach ($properties as $data) {
+            $data['slug'] = Str::slug($data['title']) . '-' . Str::random(6);
+            Property::create($data);
+        }
+    }
+}

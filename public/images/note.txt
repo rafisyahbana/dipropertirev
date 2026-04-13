@@ -1,0 +1,9 @@
+Letakkan foto-foto berikut di folder ini:
+- hero-main.jpg    (foto utama hero section)
+- hero-float.jpg   (foto melayang hero section)
+- why-main.jpg     (foto "Mengapa DiProperti")
+- why-float.jpg    (foto melayang section why)
+- no-image.jpg     (placeholder jika tidak ada foto)
+
+Foto properti akan tersimpan di: storage/app/public/properties/
+Jalankan: php artisan storage:link
